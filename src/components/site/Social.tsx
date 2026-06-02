@@ -1,12 +1,12 @@
 import { SiInstagram, SiFacebook } from "react-icons/si";
 import { FaLinkedinIn, FaAmazon } from "react-icons/fa";
-import type { ComponentType } from "react";
+import type { ComponentType, CSSProperties } from "react";
 
 type Social = {
   name: string;
   handle: string;
   href: string;
-  Icon: ComponentType<{ className?: string }>;
+  Icon: ComponentType<{ className?: string; style?: CSSProperties }>;
   accent: string;
 };
 
@@ -69,19 +69,21 @@ export function Social() {
                   <div
                     className="relative w-20 h-20 rounded-full flex items-center justify-center transition-all duration-700 group-hover:scale-110"
                     style={{
-                      background: "linear-gradient(135deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01))",
-                      boxShadow: "inset 0 0 0 1px rgba(234,230,220,0.08)",
+                      background: `radial-gradient(circle at 30% 30%, ${s.accent}33, ${s.accent}11 60%, transparent 80%)`,
+                      boxShadow: `inset 0 0 0 1px ${s.accent}44`,
                     }}
                   >
                     <Icon
-                      className="w-9 h-9 text-ink-soft transition-colors duration-500"
+                      className="w-9 h-9 transition-all duration-500 group-hover:scale-110"
+                      style={{ color: s.accent }}
                     />
                     <div
                       className="absolute inset-0 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-700"
-                      style={{ boxShadow: `0 0 40px ${s.accent}55, inset 0 0 0 1px ${s.accent}55` }}
+                      style={{ boxShadow: `0 0 50px ${s.accent}88, inset 0 0 0 1px ${s.accent}99` }}
                     />
                   </div>
                 </div>
+
 
                 <div className="relative text-center">
                   <div className="font-display text-2xl mb-1 group-hover:text-gold transition-colors duration-500">{s.name}</div>
