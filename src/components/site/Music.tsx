@@ -1,19 +1,19 @@
-import { SiSpotify, SiApplemusic, SiAmazonmusic, SiYoutubemusic } from "react-icons/si";
+import { SiSpotify, SiApplemusic, SiAmazon, SiYoutubemusic } from "react-icons/si";
 import { Music2 } from "lucide-react";
-import type { ComponentType } from "react";
+import type { ComponentType, CSSProperties } from "react";
 
 type Platform = {
   name: string;
   tag: string;
   href: string;
-  Icon: ComponentType<{ className?: string }>;
+  Icon: ComponentType<{ className?: string; style?: CSSProperties }>;
   accent: string;
 };
 
 const platforms: Platform[] = [
   { name: "Spotify", tag: "Verified Artist", href: "https://open.spotify.com/artist/4gVR7tYNeyEIfcUs0iqq3v", Icon: SiSpotify, accent: "#1DB954" },
   { name: "Apple Music", tag: "Artist Profile", href: "https://music.apple.com/us/artist/arsh/1847983268", Icon: SiApplemusic, accent: "#FA2D48" },
-  { name: "Amazon Music", tag: "Streaming", href: "https://music.amazon.in/artists/B0FYY23XSQ/arsh", Icon: SiAmazonmusic, accent: "#25D1DA" },
+  { name: "Amazon Music", tag: "Streaming", href: "https://music.amazon.in/artists/B0FYY23XSQ/arsh", Icon: SiAmazon, accent: "#25D1DA" },
   { name: "JioSaavn", tag: "Featured", href: "https://www.jiosaavn.com/artist/arsh-songs/,BEpW91btC4_", Icon: Music2, accent: "#2BC5B4" },
   { name: "YouTube Music", tag: "Channel", href: "https://music.youtube.com/channel/UCXIldgmmg3up7D07VzVqjUQ", Icon: SiYoutubemusic, accent: "#FF0000" },
 ];
@@ -77,14 +77,10 @@ export function Music() {
                     </div>
                   </div>
                   <Icon
-                    className="w-12 h-12 md:w-14 md:h-14 text-ink-soft transition-all duration-700 group-hover:scale-110"
-                    style={{ color: undefined }}
+                    className="w-12 h-12 md:w-14 md:h-14 transition-all duration-700 group-hover:scale-110"
+                    style={{ color: p.accent }}
                   />
                 </div>
-
-                <style>{`
-                  a:hover svg[data-platform="${p.name}"] { color: ${p.accent}; }
-                `}</style>
               </a>
             );
           })}
