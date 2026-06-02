@@ -1,12 +1,12 @@
 import { SiInstagram, SiFacebook } from "react-icons/si";
 import { FaLinkedinIn, FaAmazon } from "react-icons/fa";
-import type { ComponentType } from "react";
+import type { ComponentType, CSSProperties } from "react";
 
 type Social = {
   name: string;
   handle: string;
   href: string;
-  Icon: ComponentType<{ className?: string }>;
+  Icon: ComponentType<{ className?: string; style?: CSSProperties }>;
   accent: string;
 };
 
