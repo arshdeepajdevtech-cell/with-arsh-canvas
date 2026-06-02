@@ -1,5 +1,5 @@
-import { SiInstagram, SiFacebook, SiAmazon } from "react-icons/si";
-import { FaLinkedinIn } from "react-icons/fa";
+import { SiInstagram, SiFacebook } from "react-icons/si";
+import { FaLinkedinIn, FaAmazon } from "react-icons/fa";
 import type { ComponentType } from "react";
 
 type Social = {
@@ -13,7 +13,7 @@ type Social = {
 const socials: Social[] = [
   { name: "Instagram", handle: "@arsh.there", href: "https://www.instagram.com/arsh.there/", Icon: SiInstagram, accent: "#E1306C" },
   { name: "Facebook", handle: "Arshdeep Singh", href: "http://facebook.com/share/16qG4Zzr12/?mibextid=wwXIfr", Icon: SiFacebook, accent: "#1877F2" },
-  { name: "Amazon Author", handle: "/author/arshdeep", href: "https://www.amazon.com/author/arshdeep", Icon: SiAmazon, accent: "#FF9900" },
+  { name: "Amazon Author", handle: "/author/arshdeep", href: "https://www.amazon.com/author/arshdeep", Icon: FaAmazon, accent: "#FF9900" },
   { name: "LinkedIn", handle: "Arshdeep Singh", href: "https://www.linkedin.com/in/arshdeep-singh-9800a5319", Icon: FaLinkedinIn, accent: "#0A66C2" },
 ];
 

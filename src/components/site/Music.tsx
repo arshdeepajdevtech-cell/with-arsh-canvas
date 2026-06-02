@@ -1,5 +1,5 @@
-import { SiSpotify, SiApplemusic, SiAmazon, SiYoutubemusic } from "react-icons/si";
-import { Music2 } from "lucide-react";
+import { SiSpotify, SiApplemusic, SiYoutubemusic, SiJio } from "react-icons/si";
+import { FaAmazon } from "react-icons/fa";
 import type { ComponentType, CSSProperties } from "react";
 
 type Platform = {
@@ -13,8 +13,8 @@ type Platform = {
 const platforms: Platform[] = [
   { name: "Spotify", tag: "Verified Artist", href: "https://open.spotify.com/artist/4gVR7tYNeyEIfcUs0iqq3v", Icon: SiSpotify, accent: "#1DB954" },
   { name: "Apple Music", tag: "Artist Profile", href: "https://music.apple.com/us/artist/arsh/1847983268", Icon: SiApplemusic, accent: "#FA2D48" },
-  { name: "Amazon Music", tag: "Streaming", href: "https://music.amazon.in/artists/B0FYY23XSQ/arsh", Icon: SiAmazon, accent: "#25D1DA" },
-  { name: "JioSaavn", tag: "Featured", href: "https://www.jiosaavn.com/artist/arsh-songs/,BEpW91btC4_", Icon: Music2, accent: "#2BC5B4" },
+  { name: "Amazon Music", tag: "Streaming", href: "https://music.amazon.in/artists/B0FYY23XSQ/arsh", Icon: FaAmazon, accent: "#25D1DA" },
+  { name: "JioSaavn", tag: "Featured", href: "https://www.jiosaavn.com/artist/arsh-songs/,BEpW91btC4_", Icon: SiJio, accent: "#2BC5B4" },
   { name: "YouTube Music", tag: "Channel", href: "https://music.youtube.com/channel/UCXIldgmmg3up7D07VzVqjUQ", Icon: SiYoutubemusic, accent: "#FF0000" },
 ];
 
