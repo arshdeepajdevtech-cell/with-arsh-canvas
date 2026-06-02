@@ -53,7 +53,7 @@ export function Book() {
                 className="absolute -bottom-10 left-1/2 -translate-x-1/2 w-[70%] h-12 rounded-[100%] blur-2xl opacity-60"
                 style={{ background: "radial-gradient(ellipse, rgba(212,168,67,0.45), transparent 70%)" }}
               />
-              <div className="relative animate-float">
+              <div className="relative">
                 <img
                   src={bookImg}
                   alt="The Earth and Sky Can Meet — a poetry collection by Arshdeep Singh"
@@ -63,17 +63,6 @@ export function Book() {
                   className="relative w-full"
                   style={{ filter: "drop-shadow(var(--shadow-book))" }}
                 />
-                {/* Faux cover overlay */}
-                <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-                  <div className="w-[55%] aspect-[3/4] flex flex-col items-center justify-center text-center px-4 rotate-[-8deg] translate-x-[4%]">
-                    <div className="text-[9px] uppercase tracking-[0.4em] text-gold-deep mb-3">A Poetry Collection</div>
-                    <div className="font-display text-xl md:text-2xl leading-tight text-gold-deep italic">
-                      The Earth<br />and Sky<br />Can Meet
-                    </div>
-                    <div className="w-8 h-px bg-gold-deep my-3" />
-                    <div className="text-[10px] uppercase tracking-[0.3em] text-gold-deep">Arshdeep Singh</div>
-                  </div>
-                </div>
               </div>
             </div>
           </div>
