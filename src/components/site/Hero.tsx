@@ -11,20 +11,21 @@ const identities = [
 
 export function Hero({ onAbout }: { onAbout: () => void }) {
   return (
-    <section id="top" className="relative min-h-screen overflow-hidden grain">
-      <div className="absolute inset-0">
+    <section id="top" className="relative min-h-screen overflow-hidden grain grain-animated">
+      <div className="absolute inset-0 overflow-hidden">
         <img
           src={heroBg}
           alt=""
           width={1920}
           height={1080}
-          className="w-full h-full object-cover opacity-60"
+          className="w-full h-full object-cover opacity-60 animate-hero-parallax"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-background/40 via-background/30 to-background" />
         <div className="absolute inset-0 vignette" />
       </div>
 
-      <div className="absolute top-1/3 -left-40 w-[600px] h-[600px] ambient-glow animate-pulse-glow" />
+      <div className="absolute top-1/3 -left-40 w-[600px] h-[600px] ambient-glow animate-ambient-drift" />
+      <div className="absolute bottom-1/4 -right-40 w-[520px] h-[520px] ambient-glow animate-ambient-drift" style={{ animationDelay: "-7s", animationDuration: "18s" }} />
 
       <div className="relative z-10 mx-auto max-w-[1400px] px-6 md:px-10 pt-40 pb-24 min-h-screen flex flex-col justify-between">
         <div className="flex items-center gap-4 text-[11px] uppercase tracking-[0.32em] text-ink-soft">
