@@ -17,9 +17,8 @@ export function Footer() {
             ))}
           </div>
         </div>
-        <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-[11px] uppercase tracking-[0.28em] text-ink-mute">
+        <div className="flex justify-center items-center gap-4 text-[11px] uppercase tracking-[0.28em] text-ink-mute">
           <span>© 2026 With Arsh — All Rights Reserved</span>
-          <span>Anandpur Sahib · Punjab · India</span>
         </div>
       </div>
     </footer>
