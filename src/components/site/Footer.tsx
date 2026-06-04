@@ -6,13 +6,13 @@ export function Footer() {
         <div className="overflow-hidden marquee-mask mb-12">
           <div className="flex whitespace-nowrap animate-marquee">
             {Array.from({ length: 2 }).map((_, k) => (
-              <div key={k} className="flex items-center gap-12 pr-12 font-display text-6xl md:text-8xl italic text-ink-mute/40">
+              <div key={k} className="flex items-center gap-12 pr-12 font-sans font-light text-5xl md:text-7xl uppercase tracking-[0.08em] text-ink-mute/30">
                 <span>One Mind.</span>
-                <span className="text-gold">✦</span>
+                <span className="text-gold/60">✦</span>
                 <span>Many Journeys.</span>
-                <span className="text-gold">✦</span>
+                <span className="text-gold/60">✦</span>
                 <span>With Arsh.</span>
-                <span className="text-gold">✦</span>
+                <span className="text-gold/60">✦</span>
               </div>
             ))}
           </div>
